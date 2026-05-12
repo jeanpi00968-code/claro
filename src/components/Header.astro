@@ -1,0 +1,116 @@
+---
+import HandPointRightIcon from "../icons/handPointRight.astro";
+import HomeIcon from "../icons/home.astro";
+import MobileIcon from "../icons/mobile.astro";
+---
+
+<header class="w-full bg-seven text-white px-6 py-3">
+  <div class="flex justify-between items-center">
+    <!-- Izquierda -->
+    <div class="text-xs md:text-[15px] font-bold">
+      <span>D&C DIGITAL GROUP</span>
+      <span class="font-normal"> | RUC 20608061593</span>
+    </div>
+
+    <!-- Derecha -->
+    <div class="flex items-center gap-1">
+<div class="text-base md:text-2xl text-right leading-tight hidden md:flex items-center gap-1" id="llamanosContainer">
+  <svg class="size-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#fff">
+    <path d="M280 0C408.1 0 512 103.9 512 232c0 13.3-10.7 24-24 24s-24-10.7-24-24c0-101.6-82.4-184-184-184c-13.3 0-24-10.7-24-24s10.7-24 24-24zm8 192a32 32 0 1 1 0 64 32 32 0 1 1 0-64zm-32-72c0-13.3 10.7-24 24-24c75.1 0 136 60.9 136 136c0 13.3-10.7 24-24 24s-24-10.7-24-24c0-48.6-39.4-88-88-88c-13.3 0-24-10.7-24-24zM117.5 1.4c19.4-5.3 39.7 4.6 47.4 23.2l40 96c6.8 16.3 2.1 35.2-11.6 46.3L144 207.3c33.3 70.4 90.3 127.4 160.7 160.7L345 318.7c11.2-13.7 30-18.4 46.3-11.6l96 40c18.6 7.7 28.5 28 23.2 47.4l-24 88C481.8 499.9 466 512 448 512C200.6 512 0 311.4 0 64C0 46 12.1 30.2 29.5 25.4l88-24z"/>
+  </svg>
+  <span id="llamanosText">Llámanos:</span>
+</div>
+<div class="flex flex-col items-center text-center">
+
+  <!-- Texto independiente sin hover -->
+  <div class="text-base md:text-xs leading-tight hidden md:flex items-center gap-1 " id="salesLine">
+    <span>Línea Exclusiva de Ventas</span>
+  </div>
+
+  <!-- Aquí va el número generado dinámicamente -->
+  <span class="did rounded-full flex items-center justify-center text-xs md:text-xs font-semibold hover:underline hover:text-white text-white transition duration-300 px-3 py-0">
+    <script is:inline>
+      const params = new URLSearchParams(window.location.search);
+      const TSource = params.get('T-source');
+      let showNumber = true;
+      let did = { tel: '', num: '' };
+
+      const setNumber = (body) => {
+        did.tel = body.tel;
+        did.num = body.num
+      };
+
+      if (TSource) {
+        if (TSource === '03clarohogarinternet') {
+          showNumber = false;
+          const salesLine = document.getElementById('salesLine');
+          if (salesLine) salesLine.style.display = 'none';
+          const llamanosContainer = document.getElementById('llamanosContainer');
+          if (llamanosContainer) llamanosContainer.style.display = 'none';
+        } else {
+          switch (TSource) {
+            case '01clarohogar': setNumber({ tel:'016806301', num:'(01) 6806301' }); break;
+            case '02clarointernet': setNumber({ tel:'016806302', num:'(01) 6806302' }); break;
+            case '05claroperu': setNumber({ tel:'016806545', num:'(01) 6806545' }); break;
+            case '07clarohogar': setNumber({ tel:'019049850', num:'(01) 9049850' }); break;
+            case 'p01_LIM': setNumber({ tel:'017540132', num:'(01) 7540132' }); break;
+            case 'p02_AQP': setNumber({ tel:'019041314', num:'(01) 19041314' }); break;
+            case 'p03_LAL': setNumber({ tel:'019041315', num:'(01) 9041315' }); break;
+            case 'p04_LAM': setNumber({ tel:'019041316', num:'(01) 9041316' }); break;
+            case 'planeshogar': setNumber({ tel:'016806268', num:'(01) 6806268' }); break;
+            case 'contratarinternet': setNumber({ tel:'016806466', num:'(01) 6806466' }); break;
+            case 'internetclaro': setNumber({ tel:'016809506', num:'(01) 6809506' }); break;
+            default: setNumber({ tel:'016805993', num:'(01) 6805993' }); break;
+          }
+        }
+      } else {
+        if (window.location.pathname.includes('planes-moviles')) {
+          setNumber({ tel:'016805992', num:'(01) 6805992' });
+        } else {
+          setNumber({ tel:'016805993', num:'(01) 6805993' });
+        }
+      }
+
+      const selfScript = document.currentScript;
+      selfScript.parentNode.innerHTML = showNumber ? `
+        <a style="white-space: nowrap;" class="py-px px-2 flex items-center justify-center gap-x-px text-[17px]" href="tel:${did.tel}">
+          <svg class="size-7 md:hidden" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M9 3a1 1 0 0 1 .877 .519l.051 .11l2 5a1 1 0 0 1 -.313 1.16l-.1 .068l-1.674 1.004l.063 .103a10 10 0 0 0 3.132 3.132l.102 .062l1.005 -1.672a1 1 0 0 1 1.113 -.453l.115 .039l5 2a1 1 0 0 1 .622 .807l.007 .121v4c0 1.657 -1.343 3 -3.06 2.998c-8.579 -.521 -15.418 -7.36 -15.94 -15.998a3 3 0 0 1 2.824 -2.995l.176 -.005h4z"/>
+          </svg>
+          ${did.num}
+        </a>
+      ` : '';
+    </script>
+  </span>
+</div>
+
+    </div>
+  </div>
+  
+  <div>
+    <nav class="hidden md:block pr-10 bg-primary">
+      <ul class="flex flex-col md:flex-row items-center justify-center gap-y-2 md:gap-x-2">
+
+          <!-- <li class="aniamcion-plan uppercase text-2xl font-bold text-white ">
+            <a class="link flex items-center justify-center gap-x-1" href="/" data-url="/">
+              <HomeIcon class="size-6" fill="#fff" /> planes hogar
+            </a>
+          </li>
+
+          <li class="aniamcion-plan uppercase text-2xl font-bold ">
+            <a class="link flex items-center justify-center gap-x-1" href="/planes-moviles" data-url="/planes-moviles">
+              <MobileIcon class="size-5" fill="#fff" /> planes móviles
+            </a>
+          </li> -->
+
+      </ul>
+    </nav>
+    <!-- <button class="atc py-1 px-3 flex items-center justify-center text-xxs md:text-sm uppercase gap-x-1 rounded-xl border-2 border-white text-white bg-fourth">
+      <HandPointRightIcon class="size-3" fill="#fff" />
+      "atencion al cliente y/o reclamos, haz click aquí"
+    </button> -->
+  </div>
+  
+</header>
+

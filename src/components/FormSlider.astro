@@ -1,0 +1,173 @@
+<form class="w-full md:w-1/4 md:h-[600px] flex flex-col items-center justify-between bg-white">
+    <div class="w-full h-1/6 py-8 text-2xl text-center uppercase text-white bg-primary">seguimos conectando hogares</div>
+    <div class="w-full h-5/6 flex flex-col items-center justify-center gap-10 py-12 px-8 bg-white">
+        <p class="text-4xl text-center font-semibold">¡Contactanos y te<br> contamos todas las<br> ofertas que tenemos<br> para ti!</p>
+        <div class="w-full flex flex-col gap-2">
+            <p class="text-xl text-center font-semibold text-primary">Déjanos tu número y te llamaremos</p>
+            <input name="number" type="number" maxlength="9" placeholder="987654321" class="w-full text-xl rounded-md text-center font-medium py-2 border border-primary bg-seven text-eight">
+            <p class="text-lg text-center font-semibold">*Ingresa tu número sin anteponer el (51)</p>
+        </div>
+        <button type="submit" class="py-4 px-8 rounded-full text-2xl text-center uppercase font-bold shadow-2xl text-white bg-primary" style="background-color: #60d0e6;" disabled>solicitar llamada <span class="loader" style="display: none;"/></button>
+        <span class="msg w-auto text-center font-semibold text-tertiary"></span>
+    </div>
+</form>
+
+<style>
+    .loader {
+        width: 16px;
+        height: 16px;
+        border: 5px solid #FFF;
+        border-bottom-color: transparent;
+        border-radius: 50%;
+        display: inline-block;
+        box-sizing: border-box;
+        animation: rotation 1s linear infinite;
+    }
+
+    @keyframes rotation {
+        0% {
+        transform: rotate(0deg);
+        }
+        100% {
+        transform: rotate(360deg);
+        }
+    } 
+</style>
+
+<script>
+import axios from "axios";
+
+    const forms = [...document.querySelectorAll('form')];
+    const numbers = [...document.querySelectorAll('input[type="number"]')];
+    const buttons = [...document.querySelectorAll('button[type="submit"]')];
+    const messages = [...document.querySelectorAll('span.msg')];
+    const loaders = [...document.querySelectorAll('span.loader')];
+
+    const numberValue: any = {};
+    const params = new URLSearchParams(window.location.search);
+    const TSource = params.get('T-source');
+    const regex = /^\d+$/;
+
+    const callMeNumber = async (number: string) => {
+        try {
+        const productId = localStorage.getItem("productId");
+        const subProductId = localStorage.getItem("subProductId");
+
+        const res = await axios.post('https://develzpbx.com:4004/call-me',{
+            number,
+            productId,
+            subProductId
+        },{
+            headers: {
+            "X-URL-Complete": window.location.href
+            }
+        });
+
+        return res;
+        } catch (error: any) {
+        throw new Error(error);
+        };
+    };
+
+    if (forms && numbers && loaders && buttons) {
+        for (let i = 0; i < numbers.length; i++) {
+        const number = numbers[i] as HTMLInputElement;
+
+        numberValue[i] = '';
+
+        number.addEventListener('input', (e: any) => {
+            let filteredValue = e.target.value.replace(/[^0-9]/g, '').substring(0, 9);
+
+            e.target.value = filteredValue;
+            numberValue[i] = filteredValue;
+
+            validateLength(i);
+        });
+        }
+
+        for (let i = 0; i < forms.length; i++) {
+        const form = forms[i] as HTMLFormElement;
+        const number = numbers[i] as HTMLInputElement;
+        const loader = loaders[i] as HTMLSpanElement;
+        const button = buttons[i] as HTMLButtonElement;
+        const message = messages[i] as HTMLSpanElement;
+        const numberVal = numberValue[i];
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const wsDataA = new URLSearchParams();
+
+            loader.style.display = 'inline-block';
+            button.style.backgroundColor = "#60d0e6";
+            button.disabled = true;
+
+            switch (TSource) {
+            case 'ext_1':
+                wsDataA.append("service", "PeruMovilRsCallme");
+                wsDataA.append("username", "dacar");
+                wsDataA.append("password", "StzsK46vs0a4nCJU55wD");
+                break;
+
+            case 'ext_2':
+                wsDataA.append("service", "PeruMovilResi");
+                wsDataA.append("username", "dacar");
+                wsDataA.append("password", "O8Sw36BwGurYZcFU9vsa");
+                break;
+
+            default:
+                wsDataA.append("service", "PeruHfcResi");
+                wsDataA.append("username", "dacar");
+                wsDataA.append("password", "O8Sw36BwGurYZcFU9vsa");
+                break;
+            };
+
+            if (TSource) wsDataA.append("tsource", TSource);
+
+            wsDataA.append("telephone", numberValue[i]);
+            wsDataA.append("ip", "127.0.0.1");
+
+            if (numberValue[i] && numberValue[i].trim()) {
+            try {
+                await callMeNumber(numberValue[i]);
+
+                numberValue[i] = '';
+                number.value = '';
+
+                showMessage(message, 'En breve un asesor se pondrá en contacto contigo para resolver tus dudas. Gracias');
+
+                if (TSource === "05claroperu") window.location.replace("/gracias" + window.location.search);
+            } catch (error) {
+                showMessage(message, 'Estimado cliente el número debe tener 9 dígitos o esta mal colocado.');
+            };
+
+            loader.style.display = 'none';
+            button.style.removeProperty('background-color');
+            button.disabled = false;
+            };
+        });
+        };
+    };
+
+    function validateLength(i: number) {
+        const button = buttons[i] as HTMLButtonElement;
+
+        if (numberValue[i].length === 9) {
+        button.style.removeProperty('background-color');
+        button.disabled = false;
+        } else {
+        button.style.backgroundColor = "#60d0e6";
+        button.disabled = true;
+        };
+    };
+
+    function showMessage(message: HTMLSpanElement, msg: string) {
+        if (message) {
+        message.innerText = msg;
+
+        setTimeout(() => {
+            message.innerText = '';
+        }, 3000);
+        };
+    };
+</script>

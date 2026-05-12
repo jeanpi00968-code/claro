@@ -1,0 +1,174 @@
+---
+import ChevronLeft from "../icons/chevronLeft.astro";
+import ChevronRight from "../icons/chevronRight.astro";
+import { type Img } from "../interfaces/slider"
+
+interface Props {
+  imgs: Array<Img>
+}
+
+const { imgs } = Astro.props;
+---
+
+<div class="relative w-full overflow-hidden aspect-auto sm:aspect-[3/2] md:aspect-[96/31]">
+  <ul id="slider"
+      class="relative scroll-smooth w-full h-full overflow-x-scroll snap-x snap-mandatory flex">
+    
+    {imgs.map(({ mobile, desktop, alt, width, height }, index) => (
+      <li data-id={index}
+          class="slider-item shrink-0 snap-center relative w-full h-full overflow-hidden">
+
+        <picture class="w-full h-full block">
+          <source media="(min-width: 768px)" srcset={desktop}/>
+          <source media="(max-width: 767px)" srcset={mobile}/>
+          <img class="w-full h-full object-cover object-center"
+               src={mobile}
+               alt={alt}
+               width={width}
+               height={height}
+               loading="lazy"/>
+        </picture>
+
+      </li>
+    ))}
+  </ul>
+  
+  <div id="prev" class="absolute top-1/2 -translate-y-1/2 left-5 md:left-10 cursor-pointer z-[5]">
+    <ChevronLeft width={30} height={48} fill="#ee122c" />
+
+  </div>
+  <div id="next" class="absolute top-1/2 -translate-y-1/2 right-5 cursor-pointer z-[5]">
+    <ChevronRight width={30} height={48} fill="#ee122c"/>
+  </div>
+
+  <ul id="dots"
+      class="absolute flex items-center justify-center gap-x-4 bottom-5 left-1/2 -translate-x-1/2 cursor-pointer z-[5]">
+    {imgs.map((__i, index) => (
+      <li class="size-3 rounded-full transition-all duration-300"
+          style={!index ? "background: #ee122c;" : "background: #ffffff80;"}></li>
+    ))}
+  </ul>
+</div>
+
+
+<style>
+  #slider {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    overflow-x: scroll;
+  }
+</style>
+
+<script>
+  const slider = document.getElementById('slider') as HTMLElement;
+  const prev = document.getElementById('prev') as HTMLDivElement;
+  const next = document.getElementById('next') as HTMLDivElement;
+  const dots = document.getElementById('dots') as HTMLUListElement;
+
+  let actionUser = false;
+  let executeFirstInit = false;
+
+  if (slider && prev && next && dots) {
+		let slides = Array.from(slider.children) as Array<HTMLElement>;
+    let arrayDots = [...dots.children];
+		let actualIndex = 0;
+		let intervalSlider: any;
+
+    function paintDot(index: number) {
+      for (let i = 0; i < arrayDots.length; i++) {
+        const element = arrayDots[i] as HTMLLIElement;
+
+        element.style.background = "#ffffff80";
+      };
+
+      const dot = arrayDots[index] as HTMLLIElement;
+
+      dot.style.background = "#ee122c";
+    };
+		function changeSlide(index?: number) {
+			actualIndex = ((index ?? (actualIndex + 1))) % slides.length;
+
+      const slide = slider.children[actualIndex] as HTMLElement;
+
+      if (slide.dataset.id) paintDot(+slide.dataset.id);
+
+			slider.scrollLeft = slides[actualIndex].offsetLeft;
+		};
+		function InitSlider() {
+			intervalSlider = setInterval(changeSlide, 5000);
+		};
+    function userAction() {
+      console.log("action")
+      actionUser = true;
+    };
+    function onLoad() {
+      document.onmousemove = userAction;
+      document.onkeydown = userAction;
+      // document.onscroll = userAction;
+      document.onclick = userAction;
+
+      setInterval(() => {
+        if (actionUser && !executeFirstInit) {
+          InitSlider();
+          executeFirstInit = true;
+        }
+      }, 1000);
+    }
+
+		// InitSlider();
+
+    prev.addEventListener('click', () => {
+			clearInterval(intervalSlider);
+
+			actualIndex = (actualIndex - 1 + slides.length) % slides.length;
+
+      const slide = slider.children[actualIndex] as HTMLElement;
+
+      if (slide.dataset.id) paintDot(+slide.dataset.id);
+
+			slider.scrollLeft = slides[actualIndex].offsetLeft;
+
+			InitSlider();
+    });
+    next.addEventListener('click', () => {
+			clearInterval(intervalSlider)
+
+			actualIndex = (actualIndex + 1) % slides.length;
+
+      const slide = slider.children[actualIndex] as HTMLElement;
+
+      if (slide.dataset.id) paintDot(+slide.dataset.id);
+
+			slider.scrollLeft = slides[actualIndex].offsetLeft;
+
+			InitSlider()
+    });
+		slider.addEventListener("scroll", () => {
+			clearInterval(intervalSlider)
+
+			actualIndex = Math.round(slider.scrollLeft / slider.offsetWidth);
+
+      const slide = slider.children[actualIndex] as HTMLElement;
+
+      if (slide.dataset.id) paintDot(+slide.dataset.id);
+
+			InitSlider();
+		});
+
+    for (let i = 0; i < dots.children.length; i++) {
+      const dot = dots.children[i] as HTMLElement;
+
+      dot.addEventListener('click', () => {
+        clearInterval(intervalSlider);
+
+        paintDot(i);
+
+        changeSlide(i);
+
+        InitSlider();
+      });
+    };
+
+    window.onload = onLoad;
+  };
+</script>

@@ -1,0 +1,43 @@
+---
+import Form from "./Form.astro";
+import Modal from "./Modal.astro";
+---
+
+<Modal id='select-popup'>
+  <div class="w-[810px] max-md:w-[320px] flex max-md:flex-col relative top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 z-[100] overflow-hidden rounded-lg">
+    <button id="x-close" type="button" class="absolute cursor-pointer top-2 right-2 z-[1000000000] text-white">
+      <svg  xmlns="https://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-x"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg>
+    </button>
+    <div class="size-[360px] max-md:size-[320px] flex items-end justify-end">
+      <img class="w-full h-full object-contain" src="/img/Banner-alert.webp" alt="not found"/>
+    </div>
+    <Form className='relative md:w-[450px] w-[320px] md:h-[360px] h-[400px] p-6 rounded-none md:rounded-e-xl md:rounded-b-none rounded-b-xl bg-primary' classNameButton='bg-secondary text-white'>
+      <div class="w-full flex flex-col items-start justify-center gap-y-1">
+        <span class=" mx-auto text-center text-2xl font-bold text-white uppercase">¿Estas seguro de que
+        <br/>quieres salir?</span>
+        <div class="w-full flex flex-col items-center justify-center gap-y-px">
+          <span class="text-white text-base text-center font-semibold text-[25px]">Contactanos al</span>
+          <span class="rounded-2xl my-2 px-3 py-[2px] text-xl font-semibold text-white bg-secondary">
+            <script is:inline>
+              const selfScripPopUp = document.currentScript;
+  
+              selfScripPopUp.parentNode.innerHTML = `<a class="py-px px-2 flex items-center justify-center gap-x-px" href="tel:${did.tel}">${did.num}</a>`;
+            </script>
+          </span>
+        </div>
+        <span class="text-center text-sm font-semibold text-white">O, si lo prefieres déjanos tus datos y te llamaremos inmediatamente...</span>
+      </div>
+    </Form>
+  </div>
+</Modal>
+
+<script>
+  const closeButton = document.getElementById('x-close');
+  const modalPopUp = document.getElementById('select-popup') as any;
+
+  if (closeButton && modalPopUp) {
+    closeButton.addEventListener('click', () => {
+      modalPopUp.open = false;
+    });
+  };
+</script>

@@ -1,0 +1,28 @@
+---
+interface Props {
+  id: string
+}
+
+const { id } = Astro.props;
+---
+
+<dialog id={id} class="fixed w-full h-screen top-0 bg-black/50 z-[10000]">
+  <x-close class="w-full h-full absolute top-0 left-0 z-[1]"></x-close>
+  <slot />
+</dialog>
+
+<script>
+  const modals = [...document.querySelectorAll('dialog')];
+  const closes = [...document.querySelectorAll('x-close')];
+
+  if (closes && modals) {
+    for (let i = 0; i < closes.length; i++) {
+      const close = closes[i];
+      const modal = modals[i];
+
+      close.addEventListener('click', () => {
+        modal.open = false;
+      });
+    };
+  };
+</script>

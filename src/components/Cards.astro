@@ -1,0 +1,234 @@
+---
+import ModalCallForm from "../components/ModalCallForm.astro";
+import CardDestacadas from "./cards/CardDestacadas.astro";
+import CardNormal from "./cards/CardNormal.astro";
+import CardMovil from "./cards/CardMovil.astro";
+import CardEquipos from "./cards/CardEquipos.astro";
+
+const { data } = Astro.props;
+
+const url = new URL(Astro.request.url);
+const tSource = url.searchParams.get("T-source");
+const hideCallSection = tSource === "03clarohogarinternet" && 
+  (url.pathname === "/" || url.pathname === "/planes-moviles/");
+
+const categories = Object.keys(data);
+let firstCategory = categories[0];
+let firstSubtabs = data[firstCategory].subtabs;
+let firstSubtab = firstSubtabs ? firstSubtabs[0] : null;
+
+// Helper to get all cards flat
+const allCards: any[] = [];
+categories.forEach(cat => {
+  const block = data[cat];
+  const style = block.style;
+  const msg = block.msg;
+  
+  if (block.subtabs) {
+    block.subtabs.forEach((sub: string) => {
+      block.data[sub].forEach((item: any) => {
+        allCards.push({ item, category: cat, subtab: sub, style, categoryMsg: msg });
+      });
+    });
+  } else {
+    block.data.forEach((item: any) => {
+      allCards.push({ item, category: cat, subtab: "", style, categoryMsg: msg });
+    });
+  }
+});
+---
+
+<ModalCallForm hideCallSection={hideCallSection} />
+<!-- TABS PRINCIPALES -->
+<ul id="main-tabs" class="w-full flex flex-wrap justify-center gap-4 mt-6 mb-4">
+  {categories.map((c, i) => (
+    <li>
+      <button data-cat={c}
+        class={`tab-btn px-5 py-2 rounded-lg font-semibold text-sm w-50 transition border
+          ${i === 0 ? 'bg-red-600 text-white shadow active' : 'bg-gray-200 text-red-600'}`}>
+        {c}
+      </button>
+    </li>
+  ))}
+</ul>
+
+<!-- SUBTABS -->
+<div id="subtabs-container" class="w-full max-w-3xl mx-auto flex justify-between rounded-full overflow-hidden mb-6 hidden">
+  <!-- JavaScript will inject the right subtabs based on category -->
+</div>
+
+<!-- INFO MESSAGES -->
+<div class="w-full flex justify-center">
+  <span id="msg" class="font-semibold text-sm text-center text-red-600"></span>
+</div>
+
+<!-- SLIDER -->
+<div class="relative w-full mt-4">
+  <div id="prev-cards" class="absolute top-1/2 -translate-y-1/2 left-3 cursor-pointer z-[5] text-4xl text-gray-500">‹</div>
+
+  <ul id="slider-cards" class="relative pb-5 w-full overflow-x-scroll scroll-smooth snap-x snap-mandatory flex no-scrollbar">
+    {allCards.map((c) => {
+      if (c.style === "destacadas") return <CardDestacadas item={c.item} category={c.category} subtab={c.subtab} />;
+      if (c.style === "equipos") return <CardEquipos item={c.item} category={c.category} subtab={c.subtab} />;
+      if (c.style === "movil") return <CardMovil item={c.item} category={c.category} subtab={c.subtab} />;
+      return <CardNormal item={c.item} category={c.category} subtab={c.subtab} />;
+    })}
+  </ul>
+
+  <div id="next-cards" class="absolute top-1/2 -translate-y-1/2 right-3 cursor-pointer z-[5] text-4xl text-gray-500">›</div>
+</div>
+
+<style>
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+
+<!-- JSON SANITIZADO FOR SUBTABS METADATA ONLY -->
+<div id="cards-meta" data-json={JSON.stringify(
+  Object.fromEntries(
+    Object.entries(data).map(([k, v]: [string, any]) => [k, { subtabs: v.subtabs, msg: v.msg }])
+  )
+)}></div>
+
+<script is:inline>
+  const metaRoot = JSON.parse(document.getElementById("cards-meta").dataset.json);
+  
+  const elTabs = document.querySelectorAll(".tab-btn");
+  const elSubTabsContainer = document.getElementById("subtabs-container");
+  const slider = document.getElementById("slider-cards");
+  const allCardItems = document.querySelectorAll(".card-item");
+  const msg = document.getElementById("msg");
+
+  const prev = document.getElementById("prev-cards");
+  const next = document.getElementById("next-cards");
+
+  let activeCategory = null;
+  let activeSubtab = null;
+  let visibleSlides = [];
+  let actualIndex = 0;
+
+  function setClasses(element, addClasses, removeClasses) {
+    if(element) {
+        element.classList.remove(...removeClasses);
+        element.classList.add(...addClasses);
+    }
+  }
+
+  function renderSubtabs() {
+    const block = metaRoot[activeCategory];
+    if (!block || !block.subtabs) {
+      elSubTabsContainer.innerHTML = "";
+      elSubTabsContainer.classList.add("hidden");
+      elSubTabsContainer.classList.remove("bg-gray-200");
+      activeSubtab = null;
+      return;
+    }
+
+    elSubTabsContainer.classList.remove("hidden");
+    elSubTabsContainer.classList.add("bg-gray-200");
+
+    elSubTabsContainer.innerHTML = block.subtabs
+      .map((s, i) => `
+        <button data-sub="${s}"
+          class="subtab-btn flex-1 py-3 text-center font-semibold text-sm transition
+            ${i === 0 ? 'bg-red-600 text-white active' : 'bg-gray-200 text-gray-700'}">
+          ${s}
+        </button>
+      `)
+      .join("");
+
+    activeSubtab = block.subtabs[0];
+
+    document.querySelectorAll(".subtab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".subtab-btn").forEach(b => {
+          b.classList.remove("bg-red-600", "text-white", "active");
+          b.classList.add("bg-gray-200", "text-gray-700");
+        });
+        btn.classList.remove("bg-gray-200", "text-gray-700");
+        btn.classList.add("bg-red-600", "text-white", "active");
+        
+        activeSubtab = btn.dataset.sub;
+        filterCards();
+      });
+    });
+  }
+
+  function filterCards() {
+    visibleSlides = [];
+    allCardItems.forEach(card => {
+      const catMatch = card.dataset.category === activeCategory;
+      const subMatch = !activeSubtab || card.dataset.subtab === activeSubtab;
+      
+      if (catMatch && subMatch) {
+        card.classList.remove("hidden");
+        visibleSlides.push(card);
+      } else {
+        card.classList.add("hidden");
+      }
+    });
+
+    // Update Message
+    const block = metaRoot[activeCategory];
+    if (block && block.msg) {
+        msg.innerText = block.msg;
+    } else {
+        msg.innerText = "";
+    }
+
+    actualIndex = 0;
+    slider.scrollLeft = 0;
+  }
+
+  elTabs.forEach(btn => {
+    btn.addEventListener("click", () => {
+      // update classes for tabs
+      elTabs.forEach(b => {
+        b.classList.remove("bg-red-600", "text-white", "shadow", "active");
+        b.classList.add("bg-gray-200", "text-red-600");
+      });
+      btn.classList.remove("bg-gray-200", "text-red-600");
+      btn.classList.add("bg-red-600", "text-white", "shadow", "active");
+
+      activeCategory = btn.dataset.cat;
+      renderSubtabs();
+      filterCards();
+    });
+  });
+
+  // Slider controls
+  prev.onclick = () => {
+    actualIndex = Math.max(0, actualIndex - 1);
+    slider.scrollLeft = visibleSlides[actualIndex]?.offsetLeft || 0;
+  };
+
+  next.onclick = () => {
+    actualIndex = Math.min(actualIndex + 1, visibleSlides.length - 1);
+    slider.scrollLeft = visibleSlides[actualIndex]?.offsetLeft || 0;
+  };
+
+  // init
+  if (elTabs.length > 0) {
+    activeCategory = elTabs[0].dataset.cat;
+    renderSubtabs();
+    filterCards();
+  }
+
+  // Footer events
+  window.addEventListener("changeCardsCategory", (ev) => {
+    const { category, subtab } = ev.detail;
+    const btn = [...elTabs].find(b => b.dataset.cat.trim().toLowerCase() === category.trim().toLowerCase());
+    if (btn) btn.click();
+    
+    if (subtab) {
+      setTimeout(() => {
+        const subBtns = document.querySelectorAll(".subtab-btn");
+        const subBtn = [...subBtns].find(s => s.dataset.sub?.trim().toLowerCase() === subtab.trim().toLowerCase());
+        if (subBtn) subBtn.click();
+      }, 100);
+    }
+  });
+
+</script>

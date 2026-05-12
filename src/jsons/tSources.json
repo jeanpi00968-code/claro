@@ -1,0 +1,24 @@
+{
+  "planes_hogar": {
+    "queue_1": {
+      "tel": "6806301",
+      "name": "01clarohogar"
+    },
+    "queue_2": {
+      "tel": "6806302",
+      "name": "02clarointernet"
+    },
+    "queue_5": {
+      "tel": "6806545",
+      "name": "05claroperu"
+    },
+    "queue_7": {
+      "tel": "6806303",
+      "name": "07clarohogar"
+    },
+    "queue_6": {
+      "tel": "6805992",
+      "name": "06claromovil"
+    }
+  }
+}

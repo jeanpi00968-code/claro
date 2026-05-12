@@ -1,0 +1,941 @@
+{
+  "planes hogar": {
+    "☆ Ofertas Destacadas": {
+      "style": "destacadas",
+      "subtabs": null,
+      "data": [
+        {
+          "featured": false,
+          "title": "2PLAY",
+          "plan": "Internet + Telefonía",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 84.90",
+          "subtext3": "Pago Mensual x 3 meses",
+          "subtext4": "Precio Regular S/ 94 al mes",
+          "icon1": "/img/renew/Wifi.png",
+          "icon2": "/img/renew/Phone.png",
+          "icon3": null,
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "S/ 0 costo de instalación (Previa Evaluación)" },
+            { "text": "Servicio WiFi 360 1 Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Descuento de pago mensual x 3 meses" }
+          ]
+        },
+        {
+          "featured": false,
+          "title": "2PLAY",
+          "plan": "Internet + Televisión",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": "50% de Dscto por 6 meses en HFC/FTTH (previa evaluación)",
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 85",
+          "subtext3": "Pago Mensual x 4 meses",
+          "subtext4": "Precio Regular S/170 al mes",
+          "icon1": "/img/renew/Wifi.png",
+          "icon2": "/img/renew/Tv.png",
+          "icon3": null,
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/renew/logoL1max1.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Estándar PRO con 105 canales en HD (Ver Guía)" },
+            { "text": "Servicio WiFi 360 1 Repetidor Gratis (Previa Evaluación)" },
+            { "text": "S/ 0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": false,
+          "title": "3PLAY",
+          "plan": "Internet + Telefonía + TV",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 87.50",
+          "subtext3": "Pago Mensual x 4 meses",
+          "subtext4": "Precio Regular S/ 175 al mes",
+          "icon1": "/img/renew/Wifi.png",
+          "icon2": "/img/renew/Phone.png",
+          "icon3": "/img/renew/Tv.png",
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/renew/logoL1max1.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado PRO con 105 canales en HD (Ver Guía)" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 1 Repetidor Gratis (Previa Evaluación)" },
+            { "text": "S/ 0 costo de instalación (Previa Evaluación)" }
+          ]
+        }
+      ]
+    },
+
+    "Planes 3 Play": {
+      "style": "normal",
+      "subtabs": null,
+      "data": [
+        {
+          "featured": false,
+          "featuredLabel": null,
+          "title": "3PLAY",
+          "plan": "Internet + Telefonía + TV",
+          "megas": "200 Mbps",
+          "promoBar": "Bono de 400 Mbps x 6 meses",
+          "SubpromoBar": null,
+          "highlightText1": "300 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 77.50",
+          "subtext3": "Pago Mensual x 4 meses",
+          "subtext4": "Precio Regular S/ 155 al mes",
+          "icons": [
+            "/img/renew/Wifi.png",
+            "/img/renew/Phone.png",
+            "/img/renew/Tv.png"
+          ],
+            "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": false,
+          "featuredLabel": null,
+          "title": "3PLAY",
+          "plan": "Internet + Telefonía + TV",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 87.50",
+          "subtext3": "Pago Mensual x 4meses",
+          "subtext4": "Precio Regular S/175 al mes",
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": false,
+          "featuredLabel": null,
+          "title": "3PLAY",
+          "plan": "Internet + Telefonía + TV",
+          "megas": "800 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "_SubpromoBar": "50% de Dscto por 3 meses en HFC/FTTH (previa evaluación)",
+          "highlightText1": "1000 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 190",
+           "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/renew/logoL1max1.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": false,
+          "featuredLabel": null,
+          "title": "3PLAY",
+          "plan": "Internet + Telefonía + TV",
+          "megas": "800 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "_SubpromoBar": "50% de Dscto por 3 meses en HFC/FTTH (previa evaluación)",
+          "highlightText1": "1000 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 235",
+           "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/renew/logoL1max1.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        }
+      ]
+    },
+   "Planes 2 Play": {
+      "subtabs": ["Internet + Telefonía", "Internet + Televisión"],
+      "data": {
+        "Internet + Telefonía": [
+          {
+          "featured": false,
+          "featuredLabel": null,
+          "title": "2PLAY",
+          "plan": "Internet + Telefonía",
+          "megas": "200 Mbps",
+          "promoBar": "Bono de 400 Mbps x 6 meses",
+          "SubpromoBar": null,
+          "highlightText1": "400 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 74",
+          "subtext3": "Pago Mensual",
+          "subtext4": null,
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        
+        {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "2PLAY",
+          "plan": "Internet + Telefonía",
+          "megas": "300 Mbps",
+          "promoBar": "Bono de 600 Mbps x 6 meses",
+          "SubpromoBar": null,
+          "highlightText1": "600 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 64",
+          "subtext3": "Pago Mensual x 3 meses",
+          "subtext4": "Precio Regular S/84 al mes",
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "2PLAY",
+          "plan": "Internet + Telefonía",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 84.90",
+          "subtext3": "Pago Mensual x 3 meses",
+          "subtext4": "Precio Regular S/94 al mes",
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png"
+                    ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "2PLAY",
+          "plan": "Internet + Telefonía",
+          "megas": "800 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "1000 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 105",
+          "subtext3": "Pago Mensual",
+          "subtext4":null,
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Phone.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+           ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        }
+        ],
+        "Internet + Televisión": [
+          {
+            "title": "2PLAY",
+            "plan": "Internet + Televisión",
+            "megas": "200 Mbps",
+            "promoBar": "Bono de 400 Mbps x 6 meses",
+            "SubpromoBar": null,
+            "highlightText1": "600 Mbps de velocidad con",
+            "highlightText2": "para toda la vida",
+            "highlightBadge": "Full Claro",
+            "subtext": "a solo",
+            "price": "s/ 150",
+            "subtext3": "Pago mensual",
+             "subtext4": null,
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+                    ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+            "title": "2PLAY",
+            "plan": "Internet + Televisión",
+            "megas": "400 Mbps",
+            "promoBar": "Bono de 1000 Mbps x 12 meses",
+            "SubpromoBar": null,
+            "highlightText1": "800 Mbps de velocidad con",
+            "highlightText2": "para toda la vida",
+            "highlightBadge": "Full Claro",
+            "subtext": "a solo",
+            "price": "s/ 85",
+            "subtext3": "Pago mensual x4 meses",
+             "subtext4": "Precio Regular S/170 al mes",
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+                    ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+            "title": "2PLAY",
+            "plan": "Internet + Televisión",
+            "megas": "800 Mbps",
+            "promoBar": "Bono de 1000 Mbps x 12 meses",
+            "SubpromoBar": null,
+            "highlightText1": "600 Mbps de velocidad con",
+            "highlightText2": "para toda la vida",
+            "highlightBadge": "Full Claro",
+            "subtext": "a solo",
+            "price": "s/ 185",
+            "_subtext3": "Pago mensual x 6 meses",
+             "_subtext4": "Precio Regular S/185 al mes",
+         "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+                    ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+            "title": "2PLAY",
+            "plan": "Internet + Televisión",
+            "megas": "1000 Mbps",
+            "promoBar": "Bono de 1000 Mbps x 12 meses",
+            "_SubpromoBar": "50% de Dscto por 3 meses en HFC/FTTH (previa evaluación)",
+            "highlightText1": "1000 Mbps de velocidad con",
+            "highlightText2": "para toda la vida",
+            "highlightBadge": "Full Claro",
+            "subtext": "a solo",
+            "price": "s/ 230",
+            "_subtext3": "Pago mensual x 6 meses",
+            "_subtext4": "Precio Regular S/230 al mes",
+          "icons": [
+           "/img/renew/Wifi.png",
+            "/img/renew/Tv.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+                    ],
+          "conditions": [
+            { "text": "Claro TV Avanzado con 105 canales en HD. Ver Guía" },
+            { "text": "MINUTOS ILIMITADOS a fijos y móviles de Claro + 5000 MINUTOS a otras operadoras" },
+            { "text": "100 minutos internacionales a EE.UU., Canadá, México y Puerto Rico" },
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "Hasta 2 decodificadores a costo S/0 (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        }
+        ]
+      }
+    },
+  "Internet Hogar": {
+      "subtabs": ["Internet HFC/FTTH", "Internet Fijo Inalámbrico"],
+      "data": {
+        "Internet HFC/FTTH": [
+          {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "1PLAY",
+          "plan": "Internet HFC/FTTH",
+          "megas": "200 Mbps",
+          "promoBar": "Bono de 400 Mbps x 6 meses",
+          "SubpromoBar": null,
+          "highlightText1": "300 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 69",
+          "subtext3": "Pago Mensual",
+          "icons": [
+           "/img/renew/Wifi.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+                    ],
+          "conditions": [
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "1PLAY",
+          "plan": "Internet HFC/FTTH",
+          "megas": "400 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "800 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 69.90",
+          "subtext3": "Pago Mensual x 3 meses",
+          "subtext4": "Precio Regular S/89 al mes",
+          "icons": [
+           "/img/renew/Wifi.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Servicio WiFi 360 | Repetidor Gratis (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        },
+        {
+          "featured": true,
+          "featuredLabel": "¡Mejor Oferta!",
+          "title": "1PLAY",
+          "plan": "Internet  HFC/FTTH",
+          "megas": "800 Mbps",
+          "promoBar": "Bono de 1000 Mbps x 12 meses",
+          "SubpromoBar": null,
+          "highlightText1": "1000 Mbps de velocidad con",
+          "highlightText2": "para toda la vida",
+          "highlightBadge": "Full Claro",
+          "subtext": "a solo",
+          "price": "s/ 60",
+          "subtext3": "Pago Mensual x 5 meses",
+          "subtext4": "Precio Regular S/100 al mes",
+          "icons": [
+           "/img/renew/Wifi.png"
+          ],
+          "iconsPromo": [
+            "/img/logoclarovideo.png",
+            "/img/logo/max.png"
+          ],
+          "conditions": [
+            { "text": "Servicio WiFi 360 | 2 Repetidores Gratis (Previa Evaluación)" },
+            { "text": "S/0 costo de instalación (Previa Evaluación)" }
+          ]
+        }
+        
+        ],
+
+        "Internet Fijo Inalámbrico": [
+          {
+          "featured": true,
+          "title": "1PLAY",
+          "plan": "Internet Fijo Inalámbrico",
+          "megas": "100 Mbps",
+          "price": "s/ 42.50",
+          "highlightText1": "Una vez consumidos los 100 GB,",
+          "highlightText2": "podrás adquirir un paquete adicional para seguir navegando.",
+          "subtext": "a solo",
+          "subtext3": "Pago Mensual x 2 meses",
+          "subtext4": "Precio Regular S/85 al mes",
+          "icons": [
+            "/img/renew/fijo.png"
+          ],
+          "conditions": [
+            { "text": "Modelo de Equipo ZTE MF286" },
+            { "text": "Pago Único del Equipo (Incluye chip) S/289" },
+            { "text": "Conéctalo, hasta en 5 dispositivos en simultáneo" }
+          ]
+        }
+          
+        ]
+      }
+    }
+  },
+  "planes moviles": {
+    "Planes MAX": {
+      "style": "movil",
+      "msg":"Porta o adquiere dos o más lineas desde  el Plan Max 54.90 y obtén 50% de descuento por 12 meses en todas las líneas adicionales con el menor cargo fijo. Válido para clientes nuevos y actuales.",
+      "subtabs": null,
+      "data": [
+        {
+          "title": "PLAN",
+          "title2":"MAX",
+          "gb": "20 GB",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 29.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps ilimitadas",
+          "appsText2": "",
+          "minutos": "300",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX",
+          "gb": "30 GB",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 39.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps ilimitadas",
+          "appsText2": "",
+          "minutos": "350",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX",
+          "gb": "45 GB",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 49.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "400",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX",
+          "gb": "60 GB",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 56.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "400",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX",
+          "gb": "75 GB",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 60.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "400",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 69.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 79.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 95.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 109.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 159.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 189.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        },
+        {
+          "title": "PLAN",
+          "title2":"MAX ILIMITADO",
+          "gb": "GB Ilimitados",
+          "unlimited": "Minutos y SMS Nacionales",
+          "subtext": "a solo",
+          "price": "S/ 289.90",
+          "subtext3": "Pago mensual",
+          "socials": [
+            "/img/renew/Facebook.png",
+            "/img/renew/Messenger.png",
+            "/img/renew/Threads.png",
+            "/img/renew/instagram.png",
+            "/img/renew/Whatsapp.png",
+            "/img/renew/Waze.png",
+            "/img/logo/max.png"
+          ],
+          "appsText": "Apps Ilimitadas",
+          "appsText2": "Todo por 12 meses",
+          "minutos": "limitados",
+          "international": "Minutos Internacionales",
+          "conditions": []
+        }
+      ]
+    },
+
+    "Planes + Equipos": {
+      "style": "equipos",
+      "subtabs": null,
+      "data": [
+        {
+          "model": "IPhone 16",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/iphone16.jpeg?alt=media&token=4a09fbaf-8aeb-43b3-8cf3-f2999503c61a",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "Samsung Galaxy S25 Ultra",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/s25-ultra.jpeg?alt=media&token=1ca6e23e-f5c5-4f5f-abe2-4a86f8c0da55",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "Xiaomi Note 14",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/redmi-note-14.jpeg?alt=media&token=3eda62c7-d702-4b4b-8107-93442a3a20c7",
+          "colors": ["#000", "#ccc"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "XIAOMI REDMI 14C",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/redmi-14c.jpeg?alt=media&token=0015b624-93e9-4da3-a4de-9fff76ee4083",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "HONOR 400 LITE",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/HONOR-400lite.jpeg?alt=media&token=f198cdcb-d4b8-42cc-a27b-d5f57673ab2e",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "OPPO A78",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/oppo-a78.webp?alt=media&token=87d11038-fd23-4a71-ac9e-3a3dc0d0b12f",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        },
+        {
+          "model": "MOTOROLA E30",
+          "priceInfo": "A partir de Planes MAX Ilimitado S/ 69.90",
+          "img": "https://firebasestorage.googleapis.com/v0/b/develzpbx.appspot.com/o/motorola-e30.webp?alt=media&token=0720e975-5f05-4e3b-bc1c-26e79eb3c036",
+          "colors": ["#000", "#ccc", "pink"],
+          "capacity": ["128 GB", "256 GB"]
+        }    
+      ]
+    }
+  }
+}

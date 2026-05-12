@@ -1,0 +1,118 @@
+---
+const { id = "modalCallForm" } = Astro.props;
+---
+
+<div 
+  id={id}
+  class="fixed inset-0 bg-black/50 flex items-center justify-center z-[99999] hidden"
+  onclick="if(event.target === this) this.classList.add('hidden')"
+>
+
+  <!-- CONTENEDOR GENERAL -->
+  <div class="w-[90%] max-w-md relative">
+
+    <!-- POPUP PRINCIPAL ROJO -->
+    <div class="bg-[#E30613] text-white rounded-t-[28px] p-8 pb-0 text-center shadow-2xl relative z-20">
+
+      <!-- BOTÓN CERRAR -->
+      <button 
+        onclick={`document.getElementById('${id}').classList.add('hidden')`}
+        class="absolute top-4 right-5 text-white text-3xl font-light leading-none hover:opacity-80"
+      >×</button>
+
+      <!-- TÍTULO -->
+      <h2 class="text-[28px] font-bold mb-2 leading-tight">¡Buena elección!</h2>
+
+      <p class="text-[13px] leading-relaxed mb-3 px-2">
+        Déjanos tu número y te contactaremos para asesorarte<br/>
+        sin compromiso.
+      </p>
+
+      <!-- FORMULARIO -->
+      <div data-form class="w-full h-50 bg-white rounded-t-[18px]">
+      <p class="text-[13px] leading-relaxed mb-1 px-2">
+       .
+      </p>
+        <form class="flex flex-col items-center gap-3 w-full">
+
+          <!-- INPUT -->
+          <input
+            type="number"
+            placeholder="Ingrese N° de Celular"
+            class="w-55 h-6 px-4 text-[15px] text-black border-2 border-[#E30613] rounded-full outline-none text-center placeholder:text-gray-500"
+          />
+
+          <span class="text-[10px] text-black -mt-1">
+            *Ingrese su número sin anteponer el (51)
+          </span>
+
+          <!-- CHECKBOX -->
+          <label class="flex items-start gap-2 text-[11px] text-black mt-1 px-2">
+            <input type="checkbox" class="mt-0.5 w-3.5 h-3.5 accent-white flex-shrink-0" />
+            <span>He leído y Aceptado la
+            <a href="#" class="underline font-medium" onclick="document.getElementById('privacyModal').classList.remove('hidden'); return false;">Política de Privacidad</a></span>
+          </label>
+
+          <!-- BOTÓN -->
+         <button  
+        type="submit"
+        class="py-2 px-4 w-60 text-white font-bold text-center rounded-md transition-all duration-300 bg-seven hover:bg-seven opacity-50"
+        disabled
+      > 
+        Solicitar llamada
+        <span class="loader rounded-2xl" style="display: none;"></span> 
+      </button>
+
+          <!-- MENSAJE -->
+          <span class="msg text-xs text-black mt-1"></span>
+
+          <!-- LOADER -->
+          <span class="loader rounded-2xl mt-1 block" style="display:none;"></span>
+
+        </form>
+
+      </div>
+    </div>
+
+    <!-- SECCIÓN INFERIOR GRIS -->
+    <div class="call-section-bottom w-full bg-black text-white text-center py-1">
+      <p class="font-bold  text-[17px]">¿Te gustaría conversar ahora mismo?</p>
+       </div>
+      <div class="call-section-bottom w-full bg-gray-600 text-white text-center py-2 rounded-b-[28px] -mt-1 relative z-10 shadow-xl">
+      <p class="text-[15px] px-6 leading-relaxed">
+        Llámanos al <a class="font-bold ">
+         <script is:inline>
+          const r = document.currentScript;
+          r.parentNode.innerHTML = `<a href="tel:${did.tel}">${did.num}</a>`;
+        </script></a> y uno de nuestros<br/> <a class=" ">asesores te atenderá con gusto.</a>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .loader {
+    width: 16px;
+    height: 16px;
+    border: 3px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    animation: rotation 1s linear infinite;
+  }
+  @keyframes rotation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+</style>

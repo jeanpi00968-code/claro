@@ -1,0 +1,94 @@
+---
+export interface Props {
+  item: any;
+  category: string;
+  subtab?: string;
+}
+
+const { item, category, subtab = "" } = Astro.props;
+---
+
+<li class="snap-center shrink-0 w-full md:w-1/3 px-7 card-item hidden" data-category={category} data-subtab={subtab}>
+  <div class="bg-gray-200 rounded-2xl border-2 border-red-600 overflow-hidden flex flex-col h-full">
+
+    <!-- CINTA SUPERIOR -->
+    <div class="bg-[#C80000] text-white text-center py-2 font-bold text-sm">
+      ¡Oferta Online!
+    </div>
+
+    <!-- ICONOS SUPERIORES -->
+    <div class="flex justify-center gap-3 mt-3">
+      {item.icon1 && <img src={item.icon1} class="h-6" alt="" />}
+      {item.icon2 && <img src={item.icon2} class="h-6" alt="" />}
+      {item.icon3 && <img src={item.icon3} class="h-6" alt="" />}
+    </div>
+
+    <!-- TITULO -->
+    <div class="text-center mt-2">
+      <p class="text-lg font-bold text-black">{item.title}</p>
+      <p class="text-sm font-semibold text-black">{item.plan}</p>
+    </div>
+
+    <!-- MEGAS -->
+    <div class="flex justify-center mt-3">
+      <span class="px-4 py-1 border-2 border-red-600 text-red-600 rounded-lg text-xl font-bold">
+        {item.megas}
+      </span>
+    </div>
+
+    <!-- PROMO BAR -->
+    {(item.promoBar || item.SubpromoBar) && (
+      <div class="bg-gray-600 text-white text-center font-bold text-x py-2 mt-4">
+        {item.promoBar}
+        {item.SubpromoBar && <p class="text-xs mt-1">{item.SubpromoBar}</p>}
+      </div>
+    )}
+
+    <!-- HIGHLIGHTS -->
+    <div class="text-center mt-3 px-4">
+      <p class="text-red-600 font-bold text-sm">
+        {item.highlightText1}
+        {item.highlightBadge && <span class="bg-red-600 text-white px-2 py-0.5 text-xs rounded ml-1">{item.highlightBadge}</span>}
+      </p>
+      <p class="text-red-600 font-bold text-sm flex items-center justify-center gap-1">
+        {item.highlightText2}
+      </p>
+    </div>
+
+    <!-- PRECIO -->
+    <div class="text-center mt-4">
+      <p class="text-sm font-semibold">{item.subtext}</p>
+      <p class="text-4xl font-extrabold text-black">{item.price}</p>
+      {item.subtext3 && <p class="text-xs font-semibold">{item.subtext3}</p>}
+      {item.subtext4 && <p class="text-xxs text-black">{item.subtext4}</p>}
+    </div>
+
+    <!-- INCLUYE -->
+    <div class="text-center mt-4">
+      <div class="flex items-center justify-center gap-2 text-xs font-semibold">
+        <span>Incluye:</span>
+        <div class="flex gap-2">
+          {item.iconsPromo && item.iconsPromo.map((ico: string) => (
+            <img src={ico} class="h-6" alt="" />
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <!-- CONDICIONES -->
+    <ul class="mt-4 px-6 text-xxs text-black space-y-1 text-left flex-grow">
+      {item.conditions && item.conditions.map((c: any) => (
+        <li>• {c.text}</li>
+      ))}
+    </ul>
+
+    <!-- BOTÓN -->
+    <div class="px-6 mt-5 mb-4 text-center">
+      <button data-open="modalCallForm" 
+      class="w-40 bg-red-600 hover:bg-red-700 text-white font-bold rounded py-2">
+        Solicitar
+      </button>
+    </div>
+
+  </div>
+</li>

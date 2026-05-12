@@ -1,0 +1,23 @@
+---
+import Form from "./Form.astro";
+import Modal from "./Modal.astro";
+---
+
+<Modal id='select-plan'>
+  <Form className='w-[450px] h-[460px] relative top-1/2 -translate-y-1/2 mx-auto p-6 bg-primary' classNameButton='bg-secondary text-white'>
+    <div class="w-full flex flex-col items-start justify-center gap-y-1">
+      <span class=" mx-auto text-center text-[40px] font-bold text-white uppercase">¡buena elección!</span>
+      <div class="w-full flex flex-col items-center justify-center gap-y-px">
+        <span class="text-white text-sm text-center font-semibold text-[25px]">Llámanos gratis al</span>
+        <span class="did text-white text-[30px] text-center font-semibold py-[10px]">
+          <script is:inline>
+            const selfScriptSelect = document.currentScript;
+
+            selfScriptSelect.parentNode.innerHTML = `<a class="py-px px-2 flex items-center justify-center gap-x-px" href="tel:${did.tel}">${did.num}</a>`;
+          </script>
+        </span>
+      </div>
+      <span class="text-center text-sm font-semibold text-white">O, si lo prefieres déjanos tus datos y te llamaremos inmediatamente...</span>
+    </div>
+  </Form>
+</Modal>

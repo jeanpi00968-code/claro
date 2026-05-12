@@ -1,0 +1,56 @@
+---
+---
+<!-- POPUP DE GRACIAS -->
+<div id="successPopup"
+  class="fixed inset-0 bg-black/50 flex items-center justify-center z-[99999] hidden">
+  
+  <div class="bg-[#E30613] text-white rounded-xl p-6 w-[90%] max-w-md text-center relative shadow-xl">
+    
+    <h2 class="text-2xl font-bold mb-3">¡Gracias!</h2>
+
+    <p class="text-sm leading-relaxed mb-4">
+      Ya estás un paso más cerca de tu nuevo plan.  
+      En minutos nos comunicaremos contigo.
+    </p>
+
+    <div id="prioritySection">
+      <p class="text-sm leading-relaxed">
+        O si lo prefieres, llámanos directamente  
+        <br/>
+      </p>
+      <p>
+        <span id="popupPhone" class="font-bold text-white "></span>
+        <script is:inline>
+          const s = document.currentScript;
+          if(typeof did !== 'undefined' && did.tel && did.num) {
+            s.parentNode.innerHTML = `<a href="tel:${did.tel}">${did.num}</a>`;
+          }
+        </script>
+      </p>
+      <p>
+        <br/>para atención prioritaria.
+      </p>
+    </div>
+
+    <!-- Botón cerrar -->
+    <button 
+      onclick="document.getElementById('successPopup').classList.add('hidden')" 
+      class="absolute top-2 right-3 text-white text-xl font-bold"
+    >×</button>
+
+  </div>
+</div>
+
+<script is:inline>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    const tSource = params.get("T-source");
+    if (tSource === "03clarohogarinternet" && 
+        (window.location.pathname === "/" || window.location.pathname === "/planes-moviles/")) {
+      const prioritySection = document.getElementById("prioritySection");
+      if (prioritySection) {
+        prioritySection.style.cssText = "display: none !important";
+      }
+    }
+  })();
+</script>
